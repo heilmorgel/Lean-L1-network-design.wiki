@@ -2,6 +2,7 @@
 
 ## What do you find here?
 Most networks grow over time without a good concept for growth. Often there are made some compromises because installing new cables from the serverroom is too expensive. Or sometimes temporary solutions become fixed standard because nobody replaces them by a solid solution.
+
 This document suggests an advanced network concept which is already suitable for smaller networks, but is easily expandable to bigger networks and perfectly scalable. The idea for this concept was born by restructuring a company network with approx 2500 endpoints and 25 distribution racks. We realized it in 2022 and it's running great since then.
 
 ## Goals
