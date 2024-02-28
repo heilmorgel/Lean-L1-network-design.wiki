@@ -15,9 +15,9 @@ This document suggests an advanced network concept which is already suitable for
 ## Preliminary decisions
 
 * We'll use singlemode cables for backbone cabling. No multimode, copper or other media. Singlemode is not that expensive anymore, but offers a lot of advantages.
-** Speed: There are plenty of transceivers even for highest speeds. Currently the transceiver is limiting the speed, physics on the cable would allow way more.
-** Range: While other media has range limitations (copper 100m, multimode fiber 330m if running on 10G), singlemode fiber offers long range reliable connections. 10 km and more aren't really a problem.
-** Scalability: there are [WDM](https://en.wikipedia.org/wiki/Wavelength-division_multiplexing) technologies available for singlemode which offers additional scalability.
+    * Speed: There are plenty of transceivers even for highest speeds. Currently the transceiver is limiting the speed, physics on the cable would allow way more.
+    * Range: While other media has range limitations (copper 100m, multimode fiber 330m if running on 10G), singlemode fiber offers long range reliable connections. 10 km and more aren't really a problem.
+    * Scalability: there are [WDM](https://en.wikipedia.org/wiki/Wavelength-division_multiplexing) technologies available for singlemode which offers additional scalability.
 * No [STP](https://en.wikipedia.org/wiki/Spanning_Tree_Protocol) based redundancy. STP needs some time to restructure the network if an active connections has an outage. 
 
 # Theory - Layer 1 design
