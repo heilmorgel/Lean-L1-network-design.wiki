@@ -1,9 +1,12 @@
-Introduction
+# Introduction
 
-What do you find here?
+## What do you find here?
 
-Content:
+## Goals
 
-- 
+# Network design
+
+## Layer 1 design
+## Layer 2 design
 
 
